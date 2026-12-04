@@ -10,7 +10,7 @@
 # against them. Each platform builds natively (no emulation) on its own runner;
 # see .github/workflows/build.yml.
 
-ARG UBUNTU=ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+ARG UBUNTU=ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
 
 # ---------------------------------------------------------------------------
 FROM ${UBUNTU} AS toolchain
@@ -90,7 +90,7 @@ RUN xcaddy build "v${CADDY_VERSION}" \
     --with github.com/mholt/caddy-events-exec@v0.1.0 \
     --with github.com/WeidiDeng/caddy-cloudflare-ip@v0.0.0-20231130002422-f53b62aa13cb \
     --with github.com/dunglas/frankenphp/caddy@v1.13.6 \
-    --with github.com/dunglas/mercure/caddy@v1.1.6 \
+    --with github.com/dunglas/mercure/caddy@v1.1.8 \
     --with github.com/dunglas/vulcain/caddy@v1.4.6 \
     --with github.com/dunglas/caddy-cbrotli@v1.0.1 \
     --with github.com/cinderblock/caddy-librespeed@v0.1.0 \
