@@ -63,7 +63,7 @@ RUN git clone --depth 1 --branch "${WATCHER_VERSION}" https://github.com/e-dant/
 # ---------------------------------------------------------------------------
 FROM toolchain AS caddy
 ARG TARGETARCH
-ARG GO_VERSION=1.27.4
+ARG GO_VERSION=1.27.5
 RUN curl -fsSL "https://go.dev/dl/go${GO_VERSION}.linux-${TARGETARCH}.tar.gz" | tar -C /usr/local -xz
 ENV PATH="/usr/local/go/bin:/root/go/bin:${PATH}"
 
