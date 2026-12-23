@@ -90,7 +90,7 @@ RUN xcaddy build "v${CADDY_VERSION}" \
     --with github.com/mholt/caddy-events-exec@v0.1.0 \
     --with github.com/WeidiDeng/caddy-cloudflare-ip@v0.0.0-20231130002422-f53b62aa13cb \
     --with github.com/dunglas/frankenphp/caddy@v1.13.6 \
-    --with github.com/dunglas/mercure/caddy@v1.1.9 \
+    --with github.com/dunglas/mercure/caddy@v1.1.10 \
     --with github.com/dunglas/vulcain/caddy@v1.4.6 \
     --with github.com/dunglas/caddy-cbrotli@v1.0.1 \
     --with github.com/cinderblock/caddy-librespeed@v0.1.0 \
